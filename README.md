@@ -1,4 +1,11 @@
-## Hi there 👋
+# Hi 👋, I'm Bingran Chen
+
+### Ph.D. Student at Zhejiang University | Robotics & Embodied AI
+
+  - 🎓 I'm currently a **Ph.D. student at Zhejiang University**, focusing on **robot learning and embodied intelligence**.
+  - 🔭 My current research explores **World Models, World Action Models, Vision-Language-Action Models, and robot manipulation**.
+  - 🌱 I'm particularly interested in **model-based robot learning, representation learning, visuomotor policy learning, and generalizable robotic manipulation**.
+  - 📫 How to reach me: **[c845248073@gmail.com](c845248073@gmail.com)**
 
 <!--
 **WaitDerek/WaitDerek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
