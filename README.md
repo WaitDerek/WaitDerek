@@ -3,8 +3,8 @@
 ### Ph.D. Student at Zhejiang University | Robotics & Embodied AI
 
   - 🎓 I'm currently a **Ph.D. student at Zhejiang University**, focusing on **robot learning and embodied intelligence**.
-  - 🔭 My current research explores **World Models, World Action Models, Vision-Language-Action Models, and robot manipulation**.
-  - 🌱 I'm particularly interested in **model-based robot learning, representation learning, visuomotor policy learning, and generalizable robotic manipulation**.
+  - 🔭 My current research explores **World Models (WM), World Action Models (WAM), Vision-Language-Action Models (VLA), and JEPA-based representation learning** for **robotic manipulation**.
+  - 🌱 I'm particularly interested in building **embodied agents** that use **WM, WAM, and VLA models**.
   - 📫 How to reach me: **[c845248073@gmail.com](c845248073@gmail.com)**
 
 <!--
